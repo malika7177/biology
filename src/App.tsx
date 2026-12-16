@@ -456,10 +456,7 @@ function Home({ onOpen }: { onOpen: (n: number) => void }) {
         <div className="home-intro">
           <span className="eyebrow">СОДЕРЖАНИЕ</span>
           <h2>Выберите главу</h2>
-          <p>
-            Структура следует содержанию предоставленного учебника «Биология 10»
-            (Ташкент, 2022).
-          </p>
+         
         </div>
         <div className="chapter-grid">
           {names.map((name, i) => (
@@ -715,12 +712,35 @@ export default function App() {
         )}
       </div>
       <footer className="site-footer">
-        <h2>Биология 10</h2>
-        <p>Конспект, термины и тесты по предоставленному учебнику.</p>
-        <small>
-          Источник учебного содержания: «Биология 10», Ташкент, 2022.
-        </small>
-      </footer>
+  <h2>Биология 10</h2>
+
+  <p>Интерактивная образовательная платформа по биологии.</p>
+
+  <div className="footer-credits">
+    <span>✦ Designed & Developed by</span>
+    <strong>Malika Djurayeva</strong>
+  </div>
+
+  <a
+    href="https://t.me/malikadjrv"
+    target="_blank"
+    rel="noreferrer"
+    className="footer-telegram"
+  >
+    <svg
+      viewBox="0 0 24 24"
+      width="19"
+      height="19"
+      fill="currentColor"
+      aria-hidden="true"
+    >
+      <path d="M21.9 4.2 18.6 20c-.25 1.12-.9 1.4-1.82.88l-5.03-3.7-2.43 2.34c-.27.27-.5.5-1.02.5l.36-5.1 9.28-8.38c.4-.36-.09-.56-.62-.2L5.85 13.6.9 12.05c-1.08-.34-1.1-1.08.23-1.58L20.5 2.9c.9-.33 1.7.22 1.4 1.3Z" />
+    </svg>
+    <span>@malikadjrv</span>
+  </a>
+
+  <small>© 2026 Malika Djurayeva. All rights reserved.</small>
+</footer>
     </div>
   );
 }
