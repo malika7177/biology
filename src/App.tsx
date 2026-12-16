@@ -711,35 +711,35 @@ export default function App() {
           />
         )}
       </div>
-      <footer className="site-footer">
-  <h2>Биология 10</h2>
+     <footer className="site-footer">
+  <div className="footer-main">
+    <div className="footer-brand">
+      <h2>Биология 10</h2>
+      <p>Изучайте. Исследуйте. Открывайте.</p>
+    </div>
 
-  <p>Интерактивная образовательная платформа по биологии.</p>
+    <div className="footer-author">
+      <span className="footer-label">DESIGNED & DEVELOPED BY</span>
+      <strong>Malika Djurayeva</strong>
 
-  <div className="footer-credits">
-    <span>✦ Designed & Developed by</span>
-    <strong>Malika Djurayeva</strong>
+      <a
+        href="https://t.me/malikadjrv"
+        target="_blank"
+        rel="noreferrer"
+        className="footer-telegram"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M21.9 4.2 18.6 20c-.25 1.12-.9 1.4-1.82.88l-5.03-3.7-2.43 2.34c-.27.27-.5.5-1.02.5l.36-5.1 9.28-8.38c.4-.36-.09-.56-.62-.2L5.85 13.6.9 12.05c-1.08-.34-1.1-1.08.23-1.58L20.5 2.9c.9-.33 1.7.22 1.4 1.3Z" />
+        </svg>
+        <span>@malikadjrv</span>
+      </a>
+    </div>
   </div>
 
-  <a
-    href="https://t.me/malikadjrv"
-    target="_blank"
-    rel="noreferrer"
-    className="footer-telegram"
-  >
-    <svg
-      viewBox="0 0 24 24"
-      width="19"
-      height="19"
-      fill="currentColor"
-      aria-hidden="true"
-    >
-      <path d="M21.9 4.2 18.6 20c-.25 1.12-.9 1.4-1.82.88l-5.03-3.7-2.43 2.34c-.27.27-.5.5-1.02.5l.36-5.1 9.28-8.38c.4-.36-.09-.56-.62-.2L5.85 13.6.9 12.05c-1.08-.34-1.1-1.08.23-1.58L20.5 2.9c.9-.33 1.7.22 1.4 1.3Z" />
-    </svg>
-    <span>@malikadjrv</span>
-  </a>
-
-  <small>© 2026 Malika Djurayeva. All rights reserved.</small>
+  <div className="footer-bottom">
+    <span>© 2026 Malika Djurayeva</span>
+    <span>All rights reserved.</span>
+  </div>
 </footer>
     </div>
   );
