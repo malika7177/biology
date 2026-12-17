@@ -1,5 +1,5 @@
 import type { IncomingMessage, ServerResponse } from "node:http";
-import { handleAI } from "../src/server/ai";
+import { handleAI } from "../src/server/ai.js";
 
 type VercelRequest = IncomingMessage & { body?: unknown };
 type VercelResponse = ServerResponse & { status: (code:number)=>VercelResponse; json:(data:unknown)=>void };
